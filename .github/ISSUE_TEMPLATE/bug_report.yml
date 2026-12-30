@@ -1,0 +1,54 @@
+name: Bug or crash
+description: Something is broken, or the game crashed
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Pack version
+      placeholder: "2.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - Singleplayer
+        - Multiplayer server
+        - Both
+        - The game doesn't start
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include what you expected to happen. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I make it happen?
+      placeholder: |
+        1. Place a ...
+        2. Right-click ...
+        3. The game crashes
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Crash report or latest.log
+      description: Drag the file here or paste an mclo.gs link. Needed for crashes.
+  - type: textarea
+    id: changes
+    attributes:
+      label: Mods or settings you changed
+      description: List any mods you added, removed or updated, and whether shaders were on.
+  - type: input
+    id: specs
+    attributes:
+      label: Computer specs
+      description: Operating system, graphics card and memory given to Minecraft.
